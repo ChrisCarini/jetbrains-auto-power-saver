@@ -35,7 +35,7 @@ jobs:
         timeout-minutes: 1
 
       - name: Monitor disk usage
-        uses: ChrisCarini/disk-usage-action@aaf40eb87330c67b4eeebba90d83e25dc3198a66 # v0.0.1
+        uses: ChrisCarini/disk-usage-action@a103625f9c157fe8d9669bcdf26c1ec58f6be7c5 # v0.0.2
 
       - name: Check available disk space
         id: disk_space
