@@ -7,7 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3.1 to 2026.3.2
 
 ### Deprecated
 
@@ -16,6 +15,12 @@
 ### Fixed
 
 ### Security
+
+## [6.2.3] - 2026-12-19
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3.1 to 2026.3.2
 
 ## [6.2.2] - 2026-12-07
 
@@ -615,7 +620,8 @@ EOM)
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/jetbrains-auto-power-saver/compare/v6.2.2...HEAD
+[Unreleased]: https://github.com/ChrisCarini/jetbrains-auto-power-saver/compare/v6.2.3...HEAD
+[6.2.3]: https://github.com/ChrisCarini/jetbrains-auto-power-saver/compare/v6.2.2...v6.2.3
 [6.2.2]: https://github.com/ChrisCarini/jetbrains-auto-power-saver/compare/v6.2.1...v6.2.2
 [6.2.1]: https://github.com/ChrisCarini/jetbrains-auto-power-saver/compare/v6.2.0...v6.2.1
 [6.2.0]: https://github.com/ChrisCarini/jetbrains-auto-power-saver/compare/v6.1.5...v6.2.0
